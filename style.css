@@ -1,0 +1,280 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+font-size: 18px;
+max-width: 1440px;
+padding-left: 135px;
+padding-right: 135px;
+border: 2px solid red ;
+margin: 0 auto;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top:52px ;
+
+
+}
+.nav-left{
+    font-size: 35px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    justify-items: center;
+    max-width: 273.5px;
+    max-height: 48px;
+    border: 2px solid aqua;
+    padding: 7px 2px;
+
+
+}
+.nav-left > h1{
+    font-size: 32px;
+    padding-left: 10px;
+}
+.nav-left > img{
+    width: 50px;
+    max-height: auto;
+}
+.nav-menu {
+    display: flex;
+    justify-content: space-between;
+    justify-items: center;
+    align-items: center;
+    gap:50px;
+    cursor: pointer;
+    color: #424247;
+}
+.home{
+    color: #FF5400;
+    font-size: 18px;
+    font-weight: bold;
+}
+nav > div > h1 > span {
+  color: #ff5400;
+}
+
+
+/* hero section */
+.banner-sec {
+    background-image: 
+        linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.4)), 
+        url("./assets/img/Group 13 (1) (1).png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 80vh; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white; 
+}
+
+.bann {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px; 
+}
+
+.banner-sec h2 {
+    font-weight: 700;
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+.banner-sec p {
+    max-width: 650px;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+.banner-sec form {
+    background: rgba(255, 255, 255, 0.2);
+    padding: 20px;
+    border-radius: 8px;
+    backdrop-filter: blur(5px);
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.banner-sec input, .banner-sec select {
+    padding: 12px 15px;
+    border: none;
+    border-radius: 5px;
+    outline: none;
+}
+
+.banner-sec button {
+    padding: 12px 30px;
+    background-color: #ff5722; 
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.banner-sec button:hover {
+    background-color: #e64a19;
+}
+
+
+
+
+
+
+
+
+
+
+/* Destination style */
+.destination-section {
+  margin: 60px auto;
+  background-color: rgba(255, 0, 0, 0.078);
+}
+
+.destination {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 10px;
+}
+
+.destination div:nth-child(1), .destination div:nth-child(2) {
+  grid-column: span 6;
+}
+
+.destination div:nth-child(3) {
+  grid-column: span 4;
+}
+
+.destination div:nth-child(4) {
+  grid-column: span 5;
+}
+
+.destination div:nth-child(5) {
+  grid-column: span 3;
+}
+
+.destination div:nth-child(6) {
+  grid-column: span 5;
+}
+
+.destination div:nth-child(7) {
+  grid-column: span 7;
+}
+
+
+
+.destination div {
+  position: relative;
+}
+.destination strong {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  font-size: 30px;
+  font-weight: 700;
+}
+.destination img {
+  height: 100%;
+  width: 100%;
+}
+
+
+
+/* deals section */
+.deals-section {
+  margin: 50px auto;
+}
+.deals-section .deal {
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.518), rgba(0, 0, 0, 0.342)),
+    url("../assets/img/deal-2.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 65px;
+  border-radius: 20px;
+  margin-bottom: 25px;
+  display: flex;
+}
+.deals-section .deal:nth-child(even) {
+  justify-content: end;
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.518), rgba(0, 0, 0, 0.342)),
+    url("../assets/img/deal-1.png");
+}
+.deals-section .deal .card {
+  padding: 15px;
+  border-radius: 15px;
+  background-color: rgba(255, 255, 255, 0.784);
+  max-width: 520px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.deals-section .deal .card .btn {
+  width: fit-content;
+}
+
+.deals-section .deal .card .price {
+  color: rgba(255, 84, 0, 1);
+}
+nav .hamburger{
+    display: none;
+}
+
+
+
+
+
+
+
+
+@media screen and (max-width: 1250px) {
+  .container {
+    max-width: 92%;
+    margin: auto;
+  }
+}
+
+
+
+@media screen and (max-width: 768px) {
+
+  body {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+
+  .nav-menu ul { 
+    display: none;
+  }
+
+  .nav-menu .hamburger {
+    display: block !important; 
+  }
+
+
+  .destination div {
+    grid-column: span 12 !important; 
+  }
+
+  .banner-sec form {
+    flex-direction: column;
+    width: 100%;
+  }
+}
