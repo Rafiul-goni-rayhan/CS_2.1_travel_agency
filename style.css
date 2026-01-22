@@ -200,7 +200,7 @@ nav > div > h1 > span {
 .deals-section .deal {
   background-image:
     linear-gradient(rgba(0, 0, 0, 0.518), rgba(0, 0, 0, 0.342)),
-    url("../assets/img/deal-2.png");
+    url("./assets/img/deal-2.png");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -213,7 +213,7 @@ nav > div > h1 > span {
   justify-content: end;
   background-image:
     linear-gradient(rgba(0, 0, 0, 0.518), rgba(0, 0, 0, 0.342)),
-    url("../assets/img/deal-1.png");
+    url("./assets/img/deal-1.png");
 }
 .deals-section .deal .card {
   padding: 15px;
