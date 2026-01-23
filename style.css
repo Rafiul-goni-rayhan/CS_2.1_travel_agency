@@ -160,6 +160,19 @@ nav > div > h1 > span {
   border: none;
 }
 
+
+
+
+
+
+
+
+
+
+/* why to choose us  */
+.choose-up{
+  text-align: center;
+}
 .grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -172,7 +185,7 @@ nav > div > h1 > span {
   grid-column: span 2;
 }
 .grid div:nth-child(3) {
-  grid-column: span 2;
+  grid-column: 2/span 2;
 }
 .box h2 {
   font-size: 30px;
@@ -188,9 +201,24 @@ nav > div > h1 > span {
   width: 64px;
   font-size: 30px;
 }
-.box1 .box2 .box3 {
+.box1, .box2, .box3 {
   border: 2px solid #fad2d2;
+  border-radius:20px;
 }
+.box1{
+  background-color: #fbb46351;
+}
+.box2{
+  background-color: #29cdf653;
+}
+.box3{
+  background-color: #e9444451;
+}
+
+
+
+
+
 
 /* Destination style */
 .destination-section {
@@ -326,8 +354,11 @@ form{
   flex-direction: column;
   gap: 20px;
 }
-form .name .email{
-  padding: 30px;
+.name, .email{
+  padding: 20px;
+  border-radius:20px ;
+  background-color: #4242472e;
+  border: none;
 }
 
 
