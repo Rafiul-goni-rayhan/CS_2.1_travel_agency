@@ -129,10 +129,11 @@ nav > div > h1 > span {
   line-height: 1;
 }
 
-/* আইকনটিকে আলাদাভাবে কন্ট্রোল করা */
+
 .btn-banner i {
   display: flex;
   align-items: center;
+
   /* justify-content: center; */
   /* margin: 0; */
   /* padding: 0; */
@@ -174,6 +175,7 @@ nav > div > h1 > span {
   font-size: 32px;
   font-weight: bold;
   border: none;
+  cursor: pointer;
 }
 
 
