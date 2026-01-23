@@ -113,15 +113,31 @@ nav > div > h1 > span {
   outline: none;
 }
 
-.banner-sec button {
-  padding: 12px 30px;
+.btn-banner {
   background-color: #ff5722;
   color: white;
   border: none;
-  border-radius: 5px;
+  border-radius: 8px;
   cursor: pointer;
   font-weight: bold;
-  transition: 0.3s;
+  
+  display: flex;
+  justify-content: center;
+  align-items: center; 
+  gap: 10px;
+  padding: 15px 35px;
+  line-height: 1;
+}
+
+/* আইকনটিকে আলাদাভাবে কন্ট্রোল করা */
+.btn-banner i {
+  display: flex;
+  align-items: center;
+  /* justify-content: center; */
+  /* margin: 0; */
+  /* padding: 0; */
+  /* যদি এখনো আইকন উপরে মনে হয়, তবে নিচের লাইনটি ব্যবহার করুন */
+  /* transform: translateY(1px); */ 
 }
 
 .banner-sec button:hover {
@@ -320,7 +336,7 @@ nav .hamburger {
 
 
 
-
+/* newslater  */
 
 .newslater{
   display: flex;
@@ -336,7 +352,7 @@ nav .hamburger {
   border: 2px solid #e64a19;
   padding: 30px;
   border-radius: 20px;
-  padding-top: 50px;
+
 }
 .later h2{
   font-size: 48px;
