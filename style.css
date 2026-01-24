@@ -21,6 +21,7 @@ nav {
   justify-content: space-between;
   align-items: center;
   margin-top: 52px;
+  margin-bottom: 20px;
 }
 .nav-left {
   font-size: 35px;
@@ -30,7 +31,7 @@ nav {
   justify-items: center;
   max-width: 273.5px;
   max-height: 48px;
-  border: 2px solid aqua;
+ 
   padding: 7px 2px;
 }
 .nav-left > h1 {
@@ -177,6 +178,10 @@ nav > div > h1 > span {
   border: none;
   cursor: pointer;
 }
+.read-more{
+  padding: 5%;
+  min-width: 100%;
+}
 
 
 
@@ -291,10 +296,31 @@ nav > div > h1 > span {
   height: 100%;
   width: 100%;
 }
+.container-des{
+  background-color: white;
+}
+.section-header-des{
+  margin-bottom: 30px;
+  display:flex;
+  flex-direction: column;
+  /* justify-content: center; */
+  /* justify-items: center; */
+  text-align: center;
+
+}
 
 /* deals section */
 .deals-section {
   margin: 50px auto;
+}
+.section-header-discount{
+  margin-bottom: 30px;
+  display:flex;
+  flex-direction: column;
+  /* justify-content: center; */
+  /* justify-items: center; */
+  text-align: center;
+
 }
 .deals-section .deal {
   background-image:
@@ -379,10 +405,55 @@ form{
   border: none;
 }
 
+.btn-newslater{
+  padding: 10%;
+  min-width: 100%;
+}
 
 
 
+/* footer */
+.footer{
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+}
+.footer-logo > img {
+  width: 50px;
+  max-height: auto;}
+.footer-logo > h1{
+  font-size: 32px;
+  padding-left: 10px;
+}
 
+.footer-logo{
+   font-size: 35px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  justify-items: center;
+  max-width: 273.5px;
+  max-height: 48px;
+  padding: 7px 2px;
+}
+.social{
+  padding-top: 30px;
+  gap :30px;
+  font-size: 40px;
+}
+.ftp{
+  padding-top: 20px;
+  padding-bottom: 90px;
+
+}
+
+.footer{
+    background-color: #42424735;
+    border-radius: 20px;
+    padding: 20px;
+  }
 
 @media screen and (max-width: 1250px) {
   .container {
@@ -423,9 +494,7 @@ form{
     text-align: left;
   }
 
-  .tour-left p {
-    text-align: center;
-  }
+  
   .tour-left > h2 {
     font-size: 32px;
     margin-bottom: 16px;
@@ -452,7 +521,32 @@ form{
   .newslater{
     flex-direction: column;
   }
-
+.section-header{
+text-align: center;
+padding-bottom: 20px;
+}
+.des>p{
+  padding-bottom: 20px;
+    border-bottom: 2px solid #ddd;
+}
+.tour-left {
+  text-align: center;
+  display: flex;
+  justify-items: center;
+  flex-direction: column;
+  /* border: 2px solid red; */
+}
+.tour-left p {
+    text-align: center;
+  }
+  .footer{
+    background-color: #42424735;
+    border-radius: 20px;
+    padding: 20px;
+  }
+  .social{
+    cursor: pointer;
+  }
 }
 
 
